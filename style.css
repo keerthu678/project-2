@@ -1,0 +1,135 @@
+.hero{
+    background-image: url("IMG/travimg.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content h1{
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.hero-content p{
+    font-size: 25px;
+}
+
+.about-section{
+    background: linear-gradient(to right,
+    #ff6b6b,
+    #f06595,
+    #845ef7);
+
+    padding: 80px 20px;
+}
+
+.about-section h2{
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.about-section p{
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.contact-section{
+    background: linear-gradient(to right,#f8f9fa,#e3f2fd);
+}
+
+.contact-section h1{
+    color: #0d6efd;
+}
+
+.contact-section .form-control,
+.contact-section .form-select{
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.contact-section button{
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.package-section{
+    background: #f1f3f5;
+    padding: 80px 20px;
+}
+
+.package-section h2{
+    color: #845ef7;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.package-card{
+    background: white;
+    padding: 40px 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.package-card:hover{
+    transform: translateY(-10px);
+}
+
+.package-card h3{
+    color: #ff6b6b;
+    margin-bottom: 20px;
+}
+
+.package-card h1{
+    color: #343a40;
+    margin-bottom: 20px;
+}
+
+.package-card p{
+    color: #555;
+    font-size: 18px;
+}
+
+.package-btn{
+    background: #845ef7;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 25px;
+    margin-top: 15px;
+}
+
+.package-btn:hover{
+    background: #7048e8;
+    color: white;
+}
+
+.premium{
+    background: linear-gradient(to right,
+    #845ef7,
+    #9775fa);
+
+    color: white;
+}
+
+.premium p,
+.premium h1,
+.premium h3{
+    color: white;
+}
+
+/* Navbar Menu Color */
+
+.nav-link{
+    color: white;
+    font-weight: bold;
+}
+
+.nav-link:hover{
+    color: rgb(255, 25, 0);
+}

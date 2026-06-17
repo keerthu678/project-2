@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>KBS Travel World</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+
+    <a class="navbar-brand" href="#">KBS Travel World</a>
+
+    <button class="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#places">Places</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#packages">Packages</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+<section id="home" class="hero text-center text-white"></section>
+
+  <div class="hero-content">
+
+    <h1>Explore The World</h1>
+
+    <p>Travel with us and enjoy your life</p>
+
+    <button class="btn btn-warning">
+      Book Now
+    </button>
+
+  </div>
+
+</section>
+<section id="places" class="container my-5"></section>
+
+  <h2 class="text-center mb-4">
+    Popular Places
+  </h2>
+
+  <div class="row">
+
+    <!-- Card 1 -->
+    <div class="col-md-4">
+
+      <div class="card">
+
+        <img src="IMG/PARIS.webp" class="card-img-top">
+
+        <div class="card-body">
+
+          <h5>Paris</h5>
+
+          <p>Beautiful city in France</p>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4">
+
+      <div class="card">
+
+        <img src="IMG/maldives.jpg" class="card-img-top">
+
+        <div class="card-body">
+
+          <h5>Maldives</h5>
+
+          <p>Enjoy beach vacation</p>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4">
+
+      <div class="card">
+
+        <img src="IMG/dubai.jpg" class="card-img-top">
+
+        <div class="card-body">
+
+          <h5>Dubai</h5>
+
+          <p>Luxury travel experience</p>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="about-section text-white text-center">
+
+  <div class="container">
+
+    <h2 class="mb-4">
+      About Us
+    </h2>
+
+    <p>
+      We provide the best travel experience
+      with affordable packages and luxury
+      destinations around the world.
+    </p>
+
+  </div>
+
+</section>
+<section id="packages" class="package-section"></section>
+  <div class="container">
+
+    <h2 class="text-center mb-5">
+      ✈️ Travel Packages
+    </h2>
+
+    <div class="row g-4">
+
+      <!-- Package 1 -->
+      <div class="col-md-4">
+
+        <div class="package-card text-center">
+
+          <h3>🌴 Basic</h3>
+
+          <h1>₹9,999</h1>
+
+          <p>2 Days / 1 Night</p>
+
+          <p>Hotel Included</p>
+
+          <p>Free Breakfast</p>
+
+         <button onclick="bookNow()" class="btn btn-success">
+  Confirm Booking
+</button>
+
+        </div>
+
+      </div>
+
+      <!-- Package 2 -->
+      <div class="col-md-4">
+
+        <div class="package-card text-center premium">
+
+          <h3>✈️ Premium</h3>
+
+          <h1>₹19,999</h1>
+
+          <p>5 Days / 4 Nights</p>
+
+          <p>Luxury Hotel</p>
+
+          <p>Free Food & Guide</p>
+
+          <button onclick="bookNow()" class="btn btn-success">
+  Confirm Booking
+</button>
+
+        </div>
+
+      </div>
+
+      <!-- Package 3 -->
+      <div class="col-md-4">
+
+        <div class="package-card text-center">
+
+          <h3>🏝️ Luxury</h3>
+
+          <h1>₹39,999</h1>
+
+          <p>7 Days / 6 Nights</p>
+
+          <p>5 Star Resort</p>
+
+          <p>Full VIP Service</p>
+
+          <button onclick="bookNow()" class="btn btn-success">
+  Confirm Booking
+</button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="contact-section py-5" id="contact">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h1 class="fw-bold">Contact Us</h1>
+      <p class="text-muted">
+        Have questions? Plan your next trip with us.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- LEFT SIDE -->
+      <div class="col-lg-5">
+        <div class="bg-dark text-white p-5 rounded shadow h-100">
+
+          <h3 class="mb-4">Get In Touch</h3>
+
+          <p>
+            We are here to help you book your dream destination.
+          </p>
+
+          <div class="mt-4">
+
+            <p>
+              📍 Chennai, Tamil Nadu
+            </p>
+
+            <p>
+              📞 +91 98765 43210
+            </p>
+
+            <p>
+              📧 kbtravelworld@gmail.com
+            </p>
+
+            <p>
+              🌍 www.kbtravelworld.com
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="col-lg-7">
+        <div class="bg-light p-5 rounded shadow">
+
+         <form id="contactForm">
+
+  <div class="row">
+
+    <div class="col-md-6 mb-3">
+      <label class="form-label">First Name</label>
+      <input type="text" id="firstName" class="form-control" placeholder="Enter your first name">
+    </div>
+
+    <div class="col-md-6 mb-3">
+      <label class="form-label">Last Name</label>
+      <input type="text" id="lastName" class="form-control" placeholder="Enter your last name">
+    </div>
+
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Email Address</label>
+    <input type="email" id="email" class="form-control" placeholder="Enter your email">
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Destination</label>
+    <select id="destination" class="form-select">
+      <option>Select Destination</option>
+      <option>Goa</option>
+      <option>Maldives</option>
+      <option>Ooty</option>
+      <option>Kerala</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Message</label>
+    <textarea id="message" class="form-control" rows="5" placeholder="Write your message"></textarea>
+  </div>
+
+  <button type="submit" class="btn btn-primary w-100">
+    Send Message
+  </button>
+
+</form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+  emailjs.init("xMH5KCD3AY0e971sV");
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+
+emailjs.init({
+  publicKey: "xMH5KCD3AY0e971sV",
+});
+
+document
+  .getElementById("contactForm")
+  .addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const templateParams = {
+      first_name: document.getElementById("firstName").value,
+      last_name: document.getElementById("lastName").value,
+      email: document.getElementById("email").value,
+      destination: document.getElementById("destination").value,
+      message: document.getElementById("message").value
+    };
+
+    emailjs.send(
+      "service_2y2vpr9",
+      "template_hjy6ihg",
+      templateParams
+    )
+    .then(function(response) {
+
+      alert("Message Sent Successfully ✅");
+
+      console.log("SUCCESS!", response);
+
+      document.getElementById("contactForm").reset();
+
+    })
+    .catch(function(error) {
+
+      console.log("FAILED...", error);
+
+      alert(JSON.stringify(error));
+
+    });
+
+});
+</script>
+
+
+</section>
+<footer class="bg-dark text-white text-center p-3">
+
+  <p>
+    © 2026 Travel Go | All Rights Reserved
+  </p>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  function bookNow() {
+    alert("✅ Booking Successful!");
+  }
+</script>
+</body>
+</html>
